@@ -2,6 +2,5 @@
 
 int main(void)
 {
-    printf("Olá, mundo\n");
-    return 0;
+    printf("Hello, world!\n");
 }

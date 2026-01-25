@@ -1,0 +1,7 @@
+# Ignorar executáveis compilados
+hello
+mario
+cash
+
+# Arquivos temporários
+*.o
